@@ -1,0 +1,34 @@
+{
+  "name": "CppBot",
+  "description": "Native C++20 Telegram Ping Bot powered by CppGram 1.0.0.",
+  "repository": "https://github.com/Badxd/cppbot",
+  "keywords": [
+    "cpp",
+    "cppgram",
+    "telegram",
+    "telegram-bot",
+    "ping-bot",
+    "cpp20"
+  ],
+  "stack": "heroku-24",
+  "env": {
+    "BOT_TOKEN": {
+      "description": "Your Telegram bot token from @BotFather.",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-apt"
+    },
+    {
+      "url": "https://github.com/Badmunda05/heroku-buildpack-cpp"
+    }
+  ],
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  }
+}
