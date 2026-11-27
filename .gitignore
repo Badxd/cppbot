@@ -1,0 +1,38 @@
+# Build files
+build/
+.deps/
+dist/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+*.o
+*.a
+*.so
+*.exe
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Sessions and databases
+*.session
+*.session-journal
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+*.tmp
+*.part
+tmp/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
