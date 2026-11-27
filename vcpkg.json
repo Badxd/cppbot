@@ -1,0 +1,15 @@
+{
+  "name": "cppbot",
+  "version": "1.0.0",
+  "description": "Native C++20 Telegram bot powered by CppGram 1.0.0",
+  "license": "AGPL-3.0-only",
+  "dependencies": [
+    "boost-asio",
+    "boost-system",
+    "curl",
+    "openssl",
+    "nlohmann-json",
+    "zlib",
+    "sqlite3"
+  ]
+}
